@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import './PredictForm.css';
 
-const API = 'http://localhost:8000';
+const API = process.env.REACT_APP_API_URL || 'http://localhost:8000';
 
 const DEFAULTS = {
   gender: 'Male', SeniorCitizen: 'No', Partner: 'No', Dependents: 'No',

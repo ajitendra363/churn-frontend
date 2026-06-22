@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import './TopRisk.css';
 
-const API = 'http://localhost:8000';
+const API = process.env.REACT_APP_API_URL || 'http://localhost:8000';
 
 export default function TopRisk() {
   const [data, setData]       = useState(null);

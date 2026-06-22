@@ -5,7 +5,7 @@ import {
 } from 'recharts';
 import './Dashboard.css';
 
-const API = 'http://localhost:8000';
+const API = process.env.REACT_APP_API_URL || 'http://localhost:8000';
 const COLORS = { churned: '#e24b4a', retained: '#378add' };
 
 export default function Dashboard() {
